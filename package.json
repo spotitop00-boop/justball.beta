@@ -1,0 +1,15 @@
+{
+  "name": "justball-relay-server",
+  "version": "1.0.0",
+  "description": "Low-latency Socket.IO relay server for JustBall (compatible with JustBall APK)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
