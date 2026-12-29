@@ -132,6 +132,6 @@ io.on('connection', (socket) => {
   socket.on('disconnect', () => leaveAll(socket));
 });
 
-server.listen(PORT, () => {
-  console.log(`JustBall low-latency server listening on :${PORT}`);
+server.listen(PORT, '0.0.0.0', () => {
+  console.log(`JustBall low-latency server listening on 0.0.0.0:${PORT}`);
 });
